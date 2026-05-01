@@ -1,0 +1,36 @@
+.star-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.star-icon {
+  position: relative;
+  display: inline-block;
+  margin-right: 1px;
+}
+
+.star-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.star-bg polygon {
+  fill: #ddd;
+}
+
+.star-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.star-fill polygon {
+  fill: var(--color-star);
+}
+
+.star-value {
+  color: var(--color-text-light);
+  font-weight: 500;
+}

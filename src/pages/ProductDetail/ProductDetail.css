@@ -1,0 +1,236 @@
+.detail-main {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 24px;
+  animation: fadeInUp 0.3s ease;
+}
+
+.detail-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 18px;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border-medium);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-bottom: 24px;
+  transition: all var(--transition-fast);
+}
+
+.detail-back-btn:hover {
+  background: var(--color-bg-hover);
+  border-color: var(--color-text-muted);
+}
+
+/* ─── Card Layout ─── */
+.detail-card {
+  display: flex;
+  gap: 48px;
+  background: var(--color-bg-card);
+  border-radius: 16px;
+  padding: 32px;
+  border: 1px solid var(--color-border);
+  flex-wrap: wrap;
+}
+
+.detail-card__images {
+  flex: 1 1 380px;
+  min-width: 280px;
+}
+
+.detail-card__info {
+  flex: 1 1 400px;
+  min-width: 300px;
+}
+
+/* ─── Detail Info ─── */
+.detail-category {
+  font-size: 12px;
+  color: var(--color-primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.detail-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--color-text-primary);
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.detail-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.detail-review-count {
+  font-size: 13px;
+  color: var(--color-text-light);
+}
+
+.detail-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.detail-price {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.detail-original-price {
+  font-size: 18px;
+  color: var(--color-text-muted);
+  text-decoration: line-through;
+}
+
+.detail-discount-badge {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-danger);
+  background: var(--color-danger-light);
+  padding: 3px 10px;
+  border-radius: var(--radius-sm);
+}
+
+/* ─── Meta Row ─── */
+.detail-meta {
+  display: flex;
+  gap: 24px;
+  margin: 16px 0;
+  padding: 14px 0;
+  border-top: 1px solid var(--color-border-light);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.detail-meta__label {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  display: block;
+}
+
+.detail-meta__value {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-top: 2px;
+  display: block;
+}
+
+/* ─── Sections ─── */
+.detail-section {
+  margin-top: 20px;
+}
+
+.detail-section__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: 8px;
+}
+
+.detail-description {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* Tags */
+.detail-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 16px 0;
+}
+
+.detail-tag {
+  font-size: 11px;
+  color: var(--color-text-light);
+  background: #f3f4f6;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-weight: 500;
+}
+
+/* ─── Reviews ─── */
+.detail-reviews {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.review-card {
+  padding: 16px;
+  background: var(--color-bg-hover);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border-light);
+}
+
+.review-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.review-card__name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.review-card__comment {
+  font-size: 13px;
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.review-card__date {
+  font-size: 11px;
+  color: var(--color-text-muted);
+  margin-top: 6px;
+}
+
+/* ─── Error ─── */
+.detail-error {
+  padding: 40px;
+  text-align: center;
+  color: var(--color-danger);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .detail-card {
+    padding: 20px;
+    gap: 24px;
+  }
+
+  .detail-title {
+    font-size: 22px;
+  }
+
+  .detail-price {
+    font-size: 26px;
+  }
+
+  .detail-meta {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+}

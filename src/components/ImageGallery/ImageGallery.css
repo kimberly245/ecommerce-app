@@ -1,0 +1,70 @@
+.gallery {
+  width: 100%;
+  max-width: 480px;
+}
+
+.gallery__main {
+  width: 100%;
+  padding-top: 100%;
+  position: relative;
+  background: #f8f9fa;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.gallery__shimmer {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    var(--color-bg-skeleton) 8%,
+    #e8e8e8 18%,
+    var(--color-bg-skeleton) 33%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s linear infinite;
+}
+
+.gallery__main-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+  transition: opacity 0.3s;
+}
+
+.gallery__thumbs {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.gallery__thumb {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 2px solid var(--color-border);
+  background: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color var(--transition-fast);
+}
+
+.gallery__thumb--active {
+  border-color: var(--color-primary);
+}
+
+.gallery__thumb img {
+  max-width: 85%;
+  max-height: 85%;
+  object-fit: contain;
+}
